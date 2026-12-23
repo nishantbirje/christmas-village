@@ -11,8 +11,8 @@ A walkable 3D Christmas card that runs in the browser, on phones and computers. 
 Add `#` and their name to the link. Use a hyphen for a space.
 
 ```
-https://rushikeshawad.github.io/christmas-village/#Aman
-https://rushikeshawad.github.io/christmas-village/#Aman-Shah
+https://rushikeshawad.github.io/christmas-village/#Holly
+https://rushikeshawad.github.io/christmas-village/#Holly-and-Nick
 ```
 
 The name appears in the greeting and on the sign over the village gate. The part after `#` stays in the browser and is never sent to a server.
