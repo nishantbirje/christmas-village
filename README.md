@@ -2,7 +2,7 @@
 
 A walkable 3D Christmas card that runs in the browser, on phones and computers. Send a friend the link with their name on the end, and the village greets them.
 
-**[Open the village](https://rushikeshawad.github.io/christmas-village/)**
+**[Open the village](https://nishantbirje.github.io/christmas-village/)**
 
 ![A snowy village at night with a lit Christmas tree, a carousel and a welcome sign](village.jpg)
 
@@ -11,8 +11,8 @@ A walkable 3D Christmas card that runs in the browser, on phones and computers. 
 Add `#` and their name to the link. Use a hyphen for a space.
 
 ```
-https://rushikeshawad.github.io/christmas-village/#Holly
-https://rushikeshawad.github.io/christmas-village/#Holly-and-Nick
+https://nishantbirje.github.io/christmas-village/#Holly
+https://nishantbirje.github.io/christmas-village/#Holly-and-Nick
 ```
 
 The name appears in the greeting and on the sign over the village gate. The part after `#` stays in the browser and is never sent to a server.
@@ -35,7 +35,7 @@ The name appears in the greeting and on the sign over the village gate. The part
 ## Run it locally
 
 ```
-git clone https://github.com/RushikeshAwad/christmas-village.git
+git clone https://github.com/nishantbirje/christmas-village.git
 cd christmas-village
 python3 -m http.server
 ```
@@ -44,6 +44,6 @@ Then open http://localhost:8000.
 
 ## Credits
 
-Idea and direction by [Rushikesh Awad](https://github.com/RushikeshAwad). Code written with Claude, by Anthropic.
+Idea and direction by [Nishant Birje](https://github.com/nishantbirje). Code written with Claude, by Anthropic.
 
 Three.js is used under the MIT licence, see `three.LICENSE.txt`. Fonts: Berkshire Swash and Nunito, from Google Fonts.

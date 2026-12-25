@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <title>Merry Christmas village</title>
-<meta name="claude:search" content="A walkable 3D Christmas village greeting card from Rushi. Open it to see a snowy night village with lit houses, a giant tree, market stalls, a carousel, a steam train, Santa's sleigh, fireworks and carols. Look around, walk, ride the train or fly with Santa. Also: interactive Christmas card, holiday greeting, Three.js winter scene.">
+<meta name="claude:search" content="A walkable 3D Christmas village greeting card from Nishant Birje. Open it to see a snowy night village with lit houses, a giant tree, market stalls, a carousel, a steam train, Santa's sleigh, fireworks and carols. Look around, walk, ride the train or fly with Santa. Also: interactive Christmas card, holiday greeting, Three.js winter scene.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="A little 3D Christmas village from Rushi. Walk around, ride the train or fly with Santa.">
-<meta property="og:title" content="Merry Christmas from Rushi">
+<meta name="description" content="A little 3D Christmas village from Nishant Birje. Walk around, ride the train or fly with Santa.">
+<meta property="og:title" content="Merry Christmas from Nishant Birje">
 <meta property="og:description" content="I made you a little village. Turn your sound on and step inside.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://rushikeshawad.github.io/christmas-village/">
-<meta property="og:image" content="https://rushikeshawad.github.io/christmas-village/preview.jpg">
+<meta property="og:url" content="https://nishantbirje.github.io/christmas-village/">
+<meta property="og:image" content="https://nishantbirje.github.io/christmas-village/preview.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -42,7 +42,7 @@ body.still{background:#2a2560 url(village.jpg) center/cover}.still #view{display
 <canvas id="view" aria-label="A snowy 3D Christmas village at night"></canvas>
 <main id="card">
   <h1 id="title">Merry Christmas!</h1>
-  <p id="note">Rushi sent you a little village. Turn your sound on and step inside.</p>
+  <p id="note">Nishant Birje sent you a little village. Turn your sound on and step inside.</p>
   <button id="open" disabled>Hanging the lights</button>
 </main>
 
@@ -61,7 +61,7 @@ body.still{background:#2a2560 url(village.jpg) center/cover}.still #view{display
 .walking #tip{bottom:222px}
 </style>
 <div id="ui" hidden>
-  <div class="hud hi"><b id="who">Merry Christmas!</b>from Rushi</div>
+  <div class="hud hi"><b id="who">Merry Christmas!</b>from Nishant Birje</div>
   <div class="hud top">
     <button id="sound" aria-pressed="true">Music on</button>
     <button id="time">Night</button>
@@ -318,7 +318,7 @@ function paintBoard() {
   const x = board.getContext('2d'), F = '"Berkshire Swash",Georgia,serif'; x.fillStyle = '#8f1526'; x.fillRect(0, 0, 1024, 256);
   x.strokeStyle = '#ffd98c'; x.lineWidth = 8; x.strokeRect(14, 14, 996, 228); x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillStyle = '#fff3dc';
   const fit = (s, y, px) => { x.font = `${px}px ${F}`; const w = x.measureText(s).width; if (w > 930) x.font = `${px * 930 / w}px ${F}`; x.fillText(s, 512, y); };
-  fit('Merry Christmas', friend ? 88 : 96, friend ? 104 : 112); x.fillStyle = '#ffd98c'; fit(friend || 'from Rushi', friend ? 188 : 196, friend ? 78 : 62); boardTex.needsUpdate = true;
+  fit('Merry Christmas', friend ? 88 : 96, friend ? 104 : 112); x.fillStyle = '#ffd98c'; fit(friend || 'from Nishant Birje', friend ? 188 : 196, friend ? 78 : 62); boardTex.needsUpdate = true;
 }
 paintBoard();
 document.fonts?.load('80px "Berkshire Swash"').then(paintBoard).catch(() => {});
@@ -579,7 +579,7 @@ function still(why) { // no 3D here: show a picture of the village and say why
   catch { return still('The 3D village could not load. Check your connection and reload the page.'); }
   try { start(); } catch (e) {
     console.error(e);
-    still(e.message === 'no-webgl' ? 'Rushi sent you a little village. To walk around it, turn on graphics acceleration in your browser settings, or open this link on your phone.' : 'The 3D village hit a problem: ' + e.message);
+    still(e.message === 'no-webgl' ? 'Nishant Birje sent you a little village. To walk around it, turn on graphics acceleration in your browser settings, or open this link on your phone.' : 'The 3D village hit a problem: ' + e.message);
   }
 })();
 }
